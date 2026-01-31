@@ -1,0 +1,14 @@
+# Ignore raw images and cleaned dataset
+data/
+cleaned_data/
+Cleaned Data/
+
+# Ignore model weights
+*.pth
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
